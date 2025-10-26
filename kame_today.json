@@ -1,0 +1,28 @@
+{
+  "generated_at": "2025-10-26T18:20:59.992346+09:00",
+  "source_version": "1.2.0",
+  "date": "2025-10-26",
+  "season": "秋",
+  "age": {
+    "days": 104,
+    "months": 3,
+    "years": 0,
+    "category": "ハッチリング"
+  },
+  "targets": {
+    "water_temp_c": {
+      "low": 24.0,
+      "high": 26.0
+    },
+    "basking_temp_c": {
+      "low": 30.0,
+      "high": 32.0
+    },
+    "ambient_air_c": {
+      "low": 24.0,
+      "high": 27.0
+    },
+    "night_drop_c": 2.5
+  },
+  "notes": "食欲と浮力の安全を優先。止水での高水温は避け、ろ過と換水を十分に。 季節補正適用済み。 個体の様子(活動性・食欲・呼吸音・甲/皮膚の状態)を見て微調整してください。"
+}
